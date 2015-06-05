@@ -50,7 +50,7 @@ Djava.library.path=[PATH_TO_NATIVES]
 --server [SERVER_IP]
 --port [SERVER_PORT]
 ```
-注意：在Windows系統上，`[PATH_TO_LIBRARY]`字符串由`;`而不是`:`分隔，`:`是用於* nixes上。
+注意：在Windows系統上，`[PATH_TO_LIBRARY]`字符串是`;`而不是`:`分隔，`:`是用於* nixes上。
 
 ### 命令的選項
 此表是不是最終版本，可以在任何時間更改（向右滾動才能看到示例值）：
