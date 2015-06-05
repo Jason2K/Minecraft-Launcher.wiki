@@ -12,7 +12,7 @@ Minecraft 1.6啟動器啟動模式與舊啟動器不盡相同，但它有更多�
 ### 讓我們構建在命令行...
 Minecraft現在可以不使用Java編程知識進行啟動。這意味著你可以在任何你想要的編程語言構建啟動器！你需要做的唯一的事情就是建立非常長的命令並且運行它，所以讓我們進去。
 
-我已經成功地捕捉到啟動Minecraft的命令（再次，敏感值被替換）。這個命令實際上是在我的Linux系統測試，所以，如果你手動提取Natives到`/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496` 您可以運行Minecraft透過以下命令：
+我已經成功地捕捉到啟動Minecraft的命令（再次，敏感值被替換）。這個命令實際上是在我的Linux系統測試，所以，如果你手動提取Natives到`/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496`您可以運行Minecraft透過以下命令：
 ```
 /usr/lib/jvm/java-6-openjdk-amd64/jre/bin/java 
 -Xmx1G 
