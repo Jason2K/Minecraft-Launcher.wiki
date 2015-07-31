@@ -1,4 +1,4 @@
-> 我想你應該先訪問的頁面，以找出我下面說的東西： [CLICK HERE TO VISIT IT](http://assets.minecraft.net/)
+> 我想你應該先訪問的頁面，以找出我下面說的東西： [點擊這裡瀏覽](http://assets.minecraft.net/)
 
 ### 認識該XML ###
 我會節錄頁面的一小部分：
