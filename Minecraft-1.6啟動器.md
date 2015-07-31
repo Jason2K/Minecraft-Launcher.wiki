@@ -1,6 +1,7 @@
-### 介紹
+### 介紹 ###
 Minecraft 1.6啟動器啟動模式與舊啟動器不盡相同，但它有更多的功能，這就是我在反向工程花了這麼長時間的原因。
-### 啟動過程概述
+
+### 啟動過程概述 ###
 本部分簡要介紹了該怎麼做：
 
 1. 檢查需要哪些Library（你應該已經下載了他們）。
@@ -9,7 +10,7 @@ Minecraft 1.6啟動器啟動模式與舊啟動器不盡相同，但它有更多�
 4. 在每次啟動前，您切記在某處提取Natives。您提取它們的目錄被稱為[PATH_TO_NATIVES]
 5. 根據這個頁面的說明構建命令，並運行它。這將啟動遊戲。
 
-### 讓我們構建在命令行...
+### 讓我們構建在命令行... ###
 Minecraft現在可以不使用Java編程知識進行啟動。這意味著你可以在任何你想要的編程語言構建啟動器！你需要做的唯一的事情就是建立非常長的命令並且運行它，所以讓我們進去。
 
 我已經成功地捕捉到啟動Minecraft的命令（再次，敏感值被替換）。這個命令實際上是在我的Linux系統測試，所以，如果你手動提取Natives到`/home/username/.minecraft/versions/1.7.4/1.7.4-natives-465710590807496`您可以運行Minecraft透過以下命令：
@@ -30,7 +31,7 @@ Minecraft現在可以不使用Java編程知識進行啟動。這意味著你可�
 --userProperties {"twitch_access_token":["123456789123456789123456789"]} 
 --userType mojang
 ```
-### 理解命令
+### 理解命令 ###
 從我的理解，這個命令的概括如下：
 ```
 [PATH_TO_JAVA]/java 
@@ -52,7 +53,7 @@ Djava.library.path=[PATH_TO_NATIVES]
 ```
 注意：在Windows系統上，`[PATH_TO_LIBRARY]`字符串是`;`而不是`:`分隔，`:`是用於* nixes上。
 
-### 命令的選項
+### 命令的選項 ###
 此表是不是最終版本，可以在任何時間更改（向右滾動才能看到示例值）：
 
 |屬性名稱|命令行選項|意義|可接受值|範例|
@@ -74,6 +75,6 @@ Djava.library.path=[PATH_TO_NATIVES]
 |SERVER_IP|--server|連接到伺服器的IP地址（可選）|IP地址|127.0.0.1|
 |SERVER_PORT|--port|連接到伺服器的端口（僅在特定端口的伺服器）|端口號碼|25565|
 
-### 下一步做什麼
+### 下一步做什麼 ###
 只要運行該命令。無論是在Java中使用`ProcessBuilder`，在Python中使用`subprocess`或在Visual Basic中使用`Shell`，它始終都能工作。
 啟動的工作確實是在那裡結束。Minecraft會此步驟之後運行。提示：如果你想要一個整齊一點的控制台窗口，你需要做的是從進程的標準輸出數據流中讀取。但是，你需要查找你的編程語言教程要做到這一點，因為我只知道如何在Java中做到這一點（`Process.getInputStream()`也許可以使用，像我在TestMCDownloadLaunch連同一個`BufferedReader`逐行讀取輸入）。
